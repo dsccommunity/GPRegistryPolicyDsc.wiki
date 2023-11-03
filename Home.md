@@ -1,6 +1,6 @@
 # Welcome to the GPRegistryPolicyDsc wiki
 
-<sup>*GPRegistryPolicyDsc v1.3.1*</sup>
+<sup>*GPRegistryPolicyDsc v1.4.0-preview0001*</sup>
 
 Here you will find all the information you need to make use of the GPRegistryPolicyDsc
 DSC resources in the latest release. This includes details of the resources
